@@ -1,6 +1,6 @@
-module.exports = {
+export default  {
   plugins: {
-    tailwindcss: {},
+    '@tailwindcss/postcss': {},
     autoprefixer: {},
     // Add postcss-nested if you use nested selectors
     'postcss-nested': {},
