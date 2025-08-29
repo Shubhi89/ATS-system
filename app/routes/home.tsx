@@ -15,7 +15,7 @@ export default function Home() {
     <main className="bg-[url('./images/bg-main.svg')] bg-cover">
       <Navbar/>
       <section className="main-section">
-        <div className="page-heading">
+        <div className="page-heading py-16">
           <h1>Smarter resume tracking.</h1>
           <h2>Your smart AI-powered Application Tracking System</h2>
         </div>
