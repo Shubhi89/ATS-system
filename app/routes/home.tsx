@@ -1,3 +1,6 @@
+import { useEffect } from "react";
+import { useNavigate } from "react-router";
+import { usePuterStore } from "~/lib/puter";
 import { resumes } from "~/constants";
 import type { Route } from "./+types/home";
 import Navbar from "~/components/navbar";
@@ -11,9 +14,18 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
+  const { auth } = usePuterStore();
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    if (!auth.isAuthenticated) {
+      navigate('/auth?next=/');
+    }
+  }, [auth.isAuthenticated , navigate]);
+
   return (
     <main className="bg-[url('./images/bg-main.svg')] bg-cover">
-      <Navbar/>
+      <Navbar />
       {/* {Window.puter.ai.chat()} */}
       <section className="main-section">
         <div className="page-heading py-16">
@@ -22,13 +34,13 @@ export default function Home() {
         </div>
 
         {resumes.length > 0 && (
-        <div className="resumes-section">
-          {resumes.map((resume) => (
-            <ResumeCard key={resume.id} resume={resume} />
-          ))}
-        </div>
-      )}
+          <div className="resumes-section">
+            {resumes.map((resume) => (
+              <ResumeCard key={resume.id} resume={resume} />
+            ))}
+          </div>
+        )}
       </section>
     </main>
-  )
+  );
 }
