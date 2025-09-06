@@ -1,9 +1,13 @@
+import resume1 from '../images/resume_01.png';
+import resume2 from '../images/resume_02.png';
+import resume3 from '../images/resume_03.png';
+
 export const resumes: Resume[] = [
   {
     id: "1",
     companyName: "Google",
     jobTitle: "Frontend Developer",
-    imagePath: "/images/resume_01.png",
+    imagePath: resume1,
     resumePath: "/resumes/resume-1.pdf",
     feedback: {
       overallScore: 85,
@@ -33,7 +37,7 @@ export const resumes: Resume[] = [
     id: "2",
     companyName: "Microsoft",
     jobTitle: "Cloud Engineer",
-    imagePath: "/images/resume_02.png",
+    imagePath: resume2,
     resumePath: "/resumes/resume-2.pdf",
     feedback: {
       overallScore: 55,
@@ -63,7 +67,7 @@ export const resumes: Resume[] = [
     id: "3",
     companyName: "Apple",
     jobTitle: "iOS Developer",
-    imagePath: "/images/resume_03.png",
+    imagePath: resume3,
     resumePath: "/resumes/resume-3.pdf",
     feedback: {
       overallScore: 75,
@@ -93,7 +97,7 @@ export const resumes: Resume[] = [
     id: "4",
     companyName: "Google",
     jobTitle: "Frontend Developer",
-    imagePath: "/images/resume_01.png",
+    imagePath: resume1,
     resumePath: "/resumes/resume-1.pdf",
     feedback: {
       overallScore: 85,
@@ -123,7 +127,7 @@ export const resumes: Resume[] = [
     id: "5",
     companyName: "Microsoft",
     jobTitle: "Cloud Engineer",
-    imagePath: "/images/resume_02.png",
+    imagePath: resume2,
     resumePath: "/resumes/resume-2.pdf",
     feedback: {
       overallScore: 55,
@@ -153,7 +157,7 @@ export const resumes: Resume[] = [
     id: "6",
     companyName: "Apple",
     jobTitle: "iOS Developer",
-    imagePath: "/images/resume_03.png",
+    imagePath: resume3,
     resumePath: "/resumes/resume-3.pdf",
     feedback: {
       overallScore: 75,

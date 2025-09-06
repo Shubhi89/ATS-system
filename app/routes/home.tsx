@@ -5,6 +5,8 @@ import { resumes } from "~/constants";
 import type { Route } from "./+types/home";
 import Navbar from "~/components/navbar";
 import ResumeCard from "~/components/resumeCard";
+import imgMain from '../images/bg-main.svg';
+
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -24,7 +26,7 @@ export default function Home() {
   }, [auth.isAuthenticated , navigate]);
 
   return (
-    <main className="bg-[url('./images/bg-main.svg')] bg-cover">
+    <main className={`bg-[url('${imgMain}')] bg-cover`}>
       <Navbar />
       {/* {Window.puter.ai.chat()} */}
       <section className="main-section">
