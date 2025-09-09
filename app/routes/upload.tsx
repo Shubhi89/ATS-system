@@ -2,6 +2,7 @@ import React , {useState} from 'react';
 import Navbar from '~/components/navbar';
 import scanImg from '../images/resume-scan.gif';
 import homeImg from '../images/bg-main.svg';
+import FileUploader from '~/components/fileUploader';
 
 export default function Upload() {
   const [isProcessing , setIsProcessing] = useState(false);
@@ -42,7 +43,7 @@ export default function Upload() {
                   </div>
                    <div className='form-div'>
                     <label htmlFor='uploader'>Upload Resume</label>
-                    <div>Uploader</div>
+                    <FileUploader />
                   </div>
 
                   <button type='submit' className='primary-button'>Analyze your resume</button>
